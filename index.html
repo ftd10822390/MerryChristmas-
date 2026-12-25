@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#07152e"><title>Christmas Magic for Sree 🎄</title><link rel="stylesheet" href="style.css"></head>
+<body><div id="snow"></div>
+<section class="screen active" id="welcome">
+  <div class="moon"></div><div class="welcome-content">
+  <p class="eyebrow">A CHRISTMAS SURPRISE</p><h1>Merry Christmas,<br><span>Sreeeeee!</span></h1>
+  <p class="sub">A little magic is waiting for you under the Christmas sky…</p>
+  <button data-go="arrival">Enter the Christmas magic ✨</button></div>
+  <div class="trees">🎄　❄　🎄　❄　🎄</div>
+</section>
+
+<section class="screen" id="arrival">
+  <div class="moon"></div><p class="eyebrow">LOOK UP… SOMEONE IS HERE!</p>
+  <h2>Ho Ho Ho! 🎅</h2><p class="sub">Santa Vishal is flying in with a special gift for you!</p>
+  <div class="santa-flight" id="santaFlight">
+    <div class="sleigh">🛷</div>
+    <div class="santa-avatar">
+      <div class="hat"><span></span></div>
+      <div class="face-wrap"><img src="vishal-face.png" alt="Vishal's childhood face"></div>
+      <div class="beard"></div>
+      <div class="santa-body"><span class="belt"></span><span class="buckle"></span></div>
+      <div class="gift-sack">🎁</div>
+    </div>
+    <div class="arrival-caption">Santa Vishal has arrived! 🎅🏻</div>
+  </div>
+  <button data-go="gift">See your special gift 🎁</button>
+</section>
+
+<section class="screen" id="gift">
+  <p class="eyebrow">A PRESENT JUST FOR YOU</p><h2>Santa brought you something…</h2>
+  <p class="sub">Tap the gift box to unwrap your surprise.</p>
+  <button class="biggift" id="openGift" aria-label="Open your Christmas gift">🎁</button>
+  <div id="reveal" class="reveal hidden"><h2>Merryyyy Christmas, Sreeeeee! ❤️</h2><p>May your day be full of happiness, laughter and lovely surprises.</p><button data-go="memories">One more little surprise →</button></div>
+</section>
+
+<section class="screen" id="memories">
+  <p class="eyebrow">A LITTLE MEMORY TO KEEP</p><h2>Some memories are precious ❤️</h2><p class="sub">A little throwback, wrapped in Christmas magic.</p>
+  <figure><img class="memory" src="our-memory.jpg" alt="Childhood photo of two friends together"><figcaption>Little moments, lovely memories. ✨</figcaption></figure>
+  <h2>Merry Christmas, Sree!</h2><p class="sub">Sending you lots of smiles, warmth and happiness. Have a magical Christmas! 🎄</p>
+  <p class="gold">With love,<br><b>Vishal</b> ❤️</p><button class="secondary" data-go="welcome">Replay the surprise ↺</button>
+</section>
+<script src="script.js"></script></body></html>
